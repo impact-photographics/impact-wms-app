@@ -9,7 +9,7 @@ Open this link on the handheld, or scan the QR code the warehouse posts:
 
 **<https://github.com/impact-photographics/impact-wms-app/releases/latest/download/impact-wms.apk>**
 
-It always downloads the newest version, currently **0.4.18**.
+It always downloads the newest version, currently **0.4.19**.
 
 ![QR code of the download link](qr-latest.png)
 
@@ -26,6 +26,7 @@ _App not installed_, uninstall the old app first, then install again.
 
 | Version | File |
 | ------- | ---- |
+| 0.4.19 | [impact-wms-0.4.19-debug.apk](https://github.com/impact-photographics/impact-wms-app/raw/main/impact-wms-0.4.19-debug.apk) |
 | 0.4.18 | [impact-wms-0.4.18-debug.apk](https://github.com/impact-photographics/impact-wms-app/raw/main/impact-wms-0.4.18-debug.apk) |
 | 0.4.17 | [impact-wms-0.4.17-debug.apk](https://github.com/impact-photographics/impact-wms-app/raw/main/impact-wms-0.4.17-debug.apk) |
 | 0.4.15 | [impact-wms-0.4.15-debug.apk](https://github.com/impact-photographics/impact-wms-app/raw/main/impact-wms-0.4.15-debug.apk) |
